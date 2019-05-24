@@ -1,4 +1,4 @@
-# Request Examples
+# GET Request Examples and Documentation
 
 1. **Simple Search:**  
 Search through Image Collection using Jaccard Similarity between the query and the images description and link. Some NL processing is made before the similarity calculation (e.g. lemmatization, stop-word removal etc).  
