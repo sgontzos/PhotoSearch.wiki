@@ -2,6 +2,6 @@
 
 ***
 
-1. Photo Search REST API Home
+1. Home
 2. Intro
 3. Request Examples
